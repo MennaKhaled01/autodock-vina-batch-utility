@@ -1,0 +1,459 @@
+MODEL 1
+REMARK VINA RESULT:    -8.021      0.000      0.000
+REMARK INTER + INTRA:         -10.303
+REMARK INTER:                  -9.897
+REMARK INTRA:                  -0.406
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      64.562  37.050 -21.560  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      65.280  38.270 -22.192  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      64.723  39.230 -22.686  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      66.642  38.336 -22.063  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      67.508  37.134 -22.082  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      66.795  35.803 -21.756  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      67.445  34.784 -21.624  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      65.456  35.862 -21.362  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      64.909  34.770 -20.529  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      67.036  39.200 -22.421  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      63.198  36.682 -22.246  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      64.013  36.351 -24.672  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      63.350  35.686 -23.441  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      62.006  35.025 -23.844  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      68.236  37.037 -23.446  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      69.594  37.713 -23.366  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      70.487  37.371 -22.335  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      71.772  37.933 -22.300  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      72.174  38.836 -23.299  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      71.283  39.179 -24.331  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      69.995  38.620 -24.366  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.977      1.807      6.757
+REMARK INTER + INTRA:         -10.248
+REMARK INTER:                  -9.768
+REMARK INTRA:                  -0.480
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      69.201  37.860 -23.643  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      68.074  38.020 -24.695  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      68.043  38.871 -25.560  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      67.110  37.048 -24.737  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      66.619  36.351 -23.526  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      67.566  36.404 -22.306  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      67.307  35.757 -21.310  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      68.825  36.983 -22.485  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      69.929  36.578 -21.591  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      66.455  37.168 -25.504  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      69.860  39.213 -23.196  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      71.602  38.661 -25.019  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      71.343  39.370 -23.667  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      72.363  38.889 -22.603  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      65.218  36.892 -23.145  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      64.177  35.794 -23.279  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      63.325  35.768 -24.398  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      62.415  34.714 -24.567  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      62.355  33.676 -23.620  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      63.205  33.700 -22.502  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      64.115  34.756 -22.329  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.697     13.043     15.293
+REMARK INTER + INTRA:          -9.903
+REMARK INTER:                  -8.939
+REMARK INTRA:                  -0.964
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      60.590  23.536 -29.481  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      62.021  23.949 -29.054  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      62.403  24.058 -27.906  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      62.963  24.070 -30.041  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      62.643  24.569 -31.399  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      61.154  24.475 -31.801  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      60.816  24.742 -32.938  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      60.282  23.831 -30.920  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      59.045  23.226 -31.456  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      63.895  24.256 -29.683  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      59.462  24.020 -28.503  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      59.237  26.060 -26.939  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      59.347  25.576 -28.405  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      58.176  26.144 -29.250  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      63.153  26.024 -31.552  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      62.341  26.960 -30.674  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      62.706  27.151 -29.328  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      62.009  28.072 -28.533  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      60.947  28.814 -29.080  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      60.582  28.627 -30.424  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      61.276  27.701 -31.221  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.682      1.368      3.112
+REMARK INTER + INTRA:          -9.884
+REMARK INTER:                  -9.285
+REMARK INTRA:                  -0.599
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      65.170  35.433 -21.815  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      66.692  35.284 -22.068  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      67.370  34.342 -21.708  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      67.292  36.216 -22.873  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      66.881  37.639 -22.896  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      65.458  37.923 -22.364  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      64.988  39.040 -22.459  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      64.658  36.827 -22.031  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      63.189  36.981 -22.067  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      68.266  36.009 -23.067  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      64.678  34.803 -20.464  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      64.931  32.238 -20.349  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      63.974  33.419 -20.642  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      63.326  33.252 -22.041  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      67.923  38.494 -22.133  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      69.278  38.402 -22.814  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      69.456  38.952 -24.097  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      70.722  38.940 -24.700  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      71.820  38.383 -24.022  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      71.645  37.835 -22.740  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      70.378  37.842 -22.136  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.615      1.994      6.954
+REMARK INTER + INTRA:          -9.801
+REMARK INTER:                  -9.190
+REMARK INTRA:                  -0.611
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      67.208  36.861 -22.580  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      66.588  36.546 -23.965  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      66.908  37.076 -25.010  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      65.709  35.498 -24.037  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      64.774  35.157 -22.940  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      65.165  35.703 -21.548  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      64.528  35.371 -20.567  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      66.398  36.349 -21.426  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      67.058  36.380 -20.104  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      65.410  35.292 -24.985  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      67.651  38.357 -22.399  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      69.540  39.031 -24.023  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      69.188  38.578 -22.586  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      70.024  37.332 -22.193  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      63.342  35.613 -23.315  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      62.533  34.434 -23.828  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      61.972  34.477 -25.118  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      61.291  33.362 -25.628  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      61.172  32.194 -24.855  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      61.733  32.148 -23.567  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      62.411  33.265 -23.052  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.594      9.562     12.876
+REMARK INTER + INTRA:          -9.776
+REMARK INTER:                  -9.250
+REMARK INTRA:                  -0.527
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      60.035  26.050 -28.575  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      61.393  26.343 -27.889  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      62.255  25.516 -27.665  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      61.703  27.653 -27.638  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      60.683  28.661 -27.263  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      59.230  28.301 -27.645  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      58.344  29.119 -27.491  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      59.024  27.145 -28.401  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      57.814  27.051 -29.243  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      62.640  27.779 -27.270  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      59.452  24.625 -28.265  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      58.957  23.907 -30.694  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      59.730  23.580 -29.394  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      59.437  22.123 -28.946  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      60.784  28.964 -25.747  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      61.074  30.438 -25.524  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      61.302  30.918 -24.221  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      61.647  32.262 -24.016  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      61.772  33.134 -25.112  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      61.546  32.656 -26.414  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      61.197  31.311 -26.622  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.575      2.059      6.053
+REMARK INTER + INTRA:          -9.752
+REMARK INTER:                  -9.511
+REMARK INTRA:                  -0.241
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      68.589  38.311 -22.587  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      67.153  38.392 -22.009  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      66.831  38.046 -20.890  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      66.204  39.026 -22.766  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      66.184  38.961 -24.246  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      67.527  38.579 -24.907  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      67.641  38.622 -26.117  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      68.646  38.451 -24.080  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      69.989  38.649 -24.663  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      65.312  39.120 -22.292  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      69.428  37.095 -22.055  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      71.879  36.721 -21.338  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      70.574  37.510 -21.075  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      70.160  37.386 -19.585  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      65.061  37.999 -24.710  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      64.974  36.805 -23.776  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      65.927  35.773 -23.868  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      65.899  34.706 -22.959  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      64.922  34.665 -21.948  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      63.971  35.695 -21.854  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      63.994  36.763 -22.766  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.382     10.268     13.430
+REMARK INTER + INTRA:          -9.514
+REMARK INTER:                  -9.017
+REMARK INTRA:                  -0.498
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      59.694  25.717 -29.420  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      58.749  26.822 -28.884  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      57.586  26.963 -29.206  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      59.219  27.616 -27.871  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      60.639  28.026 -27.766  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      61.640  27.138 -28.538  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      62.835  27.321 -28.410  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      61.146  25.984 -29.152  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      62.069  24.856 -29.396  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      58.520  28.258 -27.510  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      59.414  25.298 -30.907  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      59.115  22.837 -30.192  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      58.549  24.003 -31.037  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      58.357  23.556 -32.511  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      60.786  29.507 -28.197  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      60.991  30.390 -26.979  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      60.911  29.834 -25.688  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      61.176  30.627 -24.562  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      61.527  31.979 -24.718  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      61.608  32.536 -26.005  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      61.340  31.746 -27.135  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.366      9.399     12.775
+REMARK INTER + INTRA:          -9.494
+REMARK INTER:                  -8.892
+REMARK INTRA:                  -0.602
+REMARK UNBOUND:                -0.406
+REMARK  Name = 1-N-methylalbonoursin.mol
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C2_2  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C7_9  and  C8_10
+REMARK    6  A    between atoms: C8_10  and  C9_11
+REMARK    7  A    between atoms: N2_19  and  C16_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C5  UNK A   1      61.442  26.808 -30.241  0.00  0.00    +0.139 C 
+ATOM      2  C6  UNK A   1      62.094  26.617 -28.848  0.00  0.00    +0.688 C 
+ATOM      3  O1  UNK A   1      62.507  25.561 -28.410  0.00  0.00    -0.633 OA
+ATOM      4  N1  UNK A   1      62.347  27.743 -28.111  0.00  0.00    -0.559 N 
+ATOM      5  C7  UNK A   1      61.461  28.930 -28.130  0.00  0.00    +0.138 C 
+ATOM      6  C15 UNK A   1      60.537  29.042 -29.363  0.00  0.00    +0.691 C 
+ATOM      7  O2  UNK A   1      59.867  30.043 -29.528  0.00  0.00    -0.632 OA
+ATOM      8  N2  UNK A   1      60.700  28.104 -30.385  0.00  0.00    -0.468 N 
+ATOM      9  C16 UNK A   1      60.286  28.466 -31.757  0.00  0.00    +0.232 C 
+ATOM     10  H10 UNK A   1      62.853  27.552 -27.251  0.00  0.00    +0.335 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C4  UNK A   1      60.614  25.571 -30.739  0.00  0.00    +0.024 C 
+BRANCH  11  13
+ATOM     12  C1  UNK A   1      59.511  23.816 -29.202  0.00  0.00    +0.019 C 
+ATOM     13  C2  UNK A   1      59.394  25.228 -29.823  0.00  0.00    -0.021 C 
+ATOM     14  C3  UNK A   1      58.034  25.384 -30.554  0.00  0.00    +0.019 C 
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+BRANCH   5  15
+ATOM     15  C8  UNK A   1      60.628  28.979 -26.825  0.00  0.00    +0.081 C 
+BRANCH  15  16
+ATOM     16  C9  UNK A   1      60.955  30.239 -26.041  0.00  0.00    -0.094 A 
+ATOM     17  C10 UNK A   1      61.011  30.196 -24.636  0.00  0.00    +0.011 A 
+ATOM     18  C11 UNK A   1      61.387  31.335 -23.910  0.00  0.00    +0.008 A 
+ATOM     19  C12 UNK A   1      61.717  32.524 -24.585  0.00  0.00    +0.008 A 
+ATOM     20  C13 UNK A   1      61.663  32.569 -25.988  0.00  0.00    +0.008 A 
+ATOM     21  C14 UNK A   1      61.282  31.431 -26.717  0.00  0.00    +0.011 A 
+ENDBRANCH  15  16
+ENDBRANCH   5  15
+TORSDOF 4
+ENDMDL

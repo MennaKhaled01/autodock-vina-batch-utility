@@ -1,0 +1,522 @@
+MODEL 1
+REMARK VINA RESULT:    -7.983      0.000      0.000
+REMARK INTER + INTRA:         -11.453
+REMARK INTER:                 -11.016
+REMARK INTRA:                  -0.437
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.518  36.763 -23.098  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      67.478  37.521 -24.282  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      68.545  38.275 -24.752  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      68.413  38.905 -25.801  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      69.759  38.260 -23.957  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      70.893  38.987 -24.365  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      72.062  38.967 -23.587  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      72.100  38.221 -22.398  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      70.967  37.496 -21.994  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      69.803  37.519 -22.778  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.703  36.792 -22.355  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      68.761  36.268 -21.496  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      66.371  37.573 -25.070  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      66.619  36.980 -25.825  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      66.388  35.909 -22.529  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      65.201  36.591 -21.806  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      63.858  36.436 -22.561  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      63.941  35.298 -23.605  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      62.616  35.057 -24.360  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      61.714  32.916 -25.462  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      62.099  33.616 -24.141  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.919      2.740      3.930
+REMARK INTER + INTRA:         -11.366
+REMARK INTER:                 -10.408
+REMARK INTRA:                  -0.958
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.988  36.369 -22.240  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      68.938  36.186 -21.218  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      70.208  36.748 -21.237  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      70.969  36.530 -20.294  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      70.548  37.565 -22.387  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      71.809  38.181 -22.482  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      72.128  38.969 -23.600  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      71.186  39.141 -24.627  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      69.927  38.526 -24.529  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      69.616  37.741 -23.407  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.366  37.150 -23.337  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      67.712  37.291 -24.091  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      68.679  35.434 -20.116  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      69.584  35.134 -19.846  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      66.578  35.788 -22.281  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      65.863  35.602 -23.641  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      64.675  36.574 -23.843  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      65.027  37.665 -24.881  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      65.627  38.942 -24.252  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      66.143  39.612 -21.824  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      65.057  39.193 -22.837  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.747      2.828      6.284
+REMARK INTER + INTRA:         -11.128
+REMARK INTER:                 -10.366
+REMARK INTRA:                  -0.762
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.979  36.292 -21.977  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      66.618  36.377 -21.631  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      65.648  36.940 -22.449  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      64.481  36.966 -22.058  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      66.090  37.463 -23.729  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      65.172  38.041 -24.624  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      65.612  38.545 -25.859  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      66.973  38.474 -26.200  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      67.886  37.895 -25.305  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      67.439  37.392 -24.073  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.363  36.825 -23.213  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      69.333  36.790 -23.486  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      66.142  35.903 -20.449  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      65.360  36.490 -20.284  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      69.094  35.682 -21.132  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      69.588  36.421 -19.865  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      70.745  37.410 -20.149  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      71.495  37.023 -21.444  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      72.205  38.214 -22.124  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      70.751  39.496 -23.814  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      71.772  38.358 -23.602  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.720      3.167      5.329
+REMARK INTER + INTRA:         -11.090
+REMARK INTER:                 -10.237
+REMARK INTRA:                  -0.853
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      70.502  37.501 -21.744  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      71.238  38.231 -22.695  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      70.739  38.603 -23.936  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      71.461  39.243 -24.701  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      69.379  38.202 -24.244  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      68.790  38.545 -25.475  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      67.474  38.150 -25.763  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      66.742  37.410 -24.820  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      67.332  37.069 -23.592  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      68.648  37.469 -23.311  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      69.201  37.121 -22.090  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      68.652  36.587 -21.436  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      72.515  38.637 -22.465  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      73.047  37.886 -22.833  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      70.985  37.067 -20.363  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      70.348  37.690 -19.096  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      69.579  36.661 -18.233  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      68.093  36.589 -18.655  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      67.606  35.154 -18.955  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      69.161  33.794 -20.486  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      68.792  34.164 -19.034  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.614      2.103      2.687
+REMARK INTER + INTRA:         -10.945
+REMARK INTER:                 -10.402
+REMARK INTRA:                  -0.543
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.114  38.580 -22.948  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      67.447  37.871 -21.779  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      68.750  37.571 -21.403  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      68.939  36.946 -20.360  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      69.809  38.027 -22.284  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      71.158  37.775 -21.975  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      72.174  38.220 -22.837  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      71.843  38.916 -24.011  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      70.496  39.166 -24.316  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      69.486  38.721 -23.449  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.166  38.985 -23.776  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      67.961  39.485 -24.626  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      66.501  37.420 -20.913  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      66.146  36.622 -21.383  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      65.709  38.949 -23.415  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      65.052  38.156 -24.571  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      64.677  36.706 -24.179  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      63.784  36.690 -22.917  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      62.589  35.718 -23.021  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      61.787  34.428 -25.096  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      62.881  34.571 -24.016  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.570      2.283      4.069
+REMARK INTER + INTRA:         -10.883
+REMARK INTER:                 -10.057
+REMARK INTRA:                  -0.826
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.538  36.865 -23.042  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      67.468  37.535 -24.278  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      68.529  38.235 -24.835  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      68.371  38.789 -25.924  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      69.768  38.262 -24.081  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      70.897  38.939 -24.576  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      72.090  38.959 -23.836  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      72.157  38.302 -22.597  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      71.029  37.626 -22.105  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      69.841  37.609 -22.851  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.747  36.931 -22.342  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      68.826  36.471 -21.448  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      66.337  37.545 -25.032  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      66.675  37.837 -25.917  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      66.416  36.072 -22.376  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      66.581  34.550 -22.150  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      66.811  34.176 -20.665  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      68.224  33.583 -20.459  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      69.272  34.627 -20.015  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      69.571  36.852 -18.762  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      68.681  35.610 -18.978  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.556      1.458      2.181
+REMARK INTER + INTRA:         -10.865
+REMARK INTER:                 -10.404
+REMARK INTRA:                  -0.461
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.677  38.643 -23.566  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      68.737  38.764 -24.484  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      70.064  38.509 -24.166  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      70.922  38.643 -25.039  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      70.346  38.097 -22.803  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      71.662  37.808 -22.398  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      71.923  37.411 -21.076  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      70.867  37.303 -20.156  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      69.555  37.590 -20.564  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      69.302  37.985 -21.887  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      67.997  38.259 -22.260  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      67.262  38.174 -21.576  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      68.537  39.144 -25.774  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      67.881  38.473 -26.094  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      66.199  38.899 -23.850  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      65.181  38.890 -22.683  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      64.445  37.537 -22.527  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      64.468  36.742 -23.853  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      64.322  35.216 -23.659  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      61.752  35.144 -23.652  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      63.048  34.681 -24.352  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.476      2.287      3.688
+REMARK INTER + INTRA:         -10.754
+REMARK INTER:                 -10.494
+REMARK INTRA:                  -0.259
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      65.091  36.183 -23.163  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      66.131  35.970 -22.239  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      67.419  36.463 -22.400  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      68.261  36.224 -21.534  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      67.680  37.240 -23.598  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      68.954  37.786 -23.836  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      69.195  38.535 -25.000  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      68.162  38.737 -25.929  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      66.891  38.191 -25.689  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      66.657  37.446 -24.522  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      65.393  36.922 -24.311  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      64.673  37.083 -24.998  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      65.949  35.253 -21.098  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      65.612  34.387 -21.443  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      63.656  35.677 -23.046  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      62.930  35.130 -24.299  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      62.043  33.897 -23.999  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      61.723  33.120 -25.297  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      61.515  31.606 -25.074  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      61.408  31.764 -27.638  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      61.148  30.889 -26.393  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.427      2.073      6.439
+REMARK INTER + INTRA:         -10.687
+REMARK INTER:                  -9.988
+REMARK INTRA:                  -0.699
+REMARK UNBOUND:                -0.437
+REMARK  Name = 2-heptyl-3-hydroxy-4-quinolone.mol
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_2
+REMARK    2  A    between atoms: C2_2  and  C3_3
+REMARK    3  A    between atoms: C3_3  and  C4_4
+REMARK    4  A    between atoms: C4_4  and  C5_5
+REMARK    5  A    between atoms: C5_5  and  C6_6
+REMARK    6  A    between atoms: C6_6  and  C7_7
+REMARK    7  A    between atoms: C7_7  and  C8_8
+REMARK    8  A    between atoms: C9_9  and  O2_19
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C8  UNK A   1      67.888  37.689 -24.185  0.00  0.00    +0.164 C 
+ATOM      2  C9  UNK A   1      66.533  37.612 -24.557  0.00  0.00    -0.049 C 
+ATOM      3  C10 UNK A   1      65.611  36.775 -23.942  0.00  0.00    +0.549 C 
+ATOM      4  O1  UNK A   1      64.446  36.779 -24.339  0.00  0.00    -0.587 OA
+ATOM      5  C11 UNK A   1      66.100  35.944 -22.857  0.00  0.00    -0.215 A 
+ATOM      6  C12 UNK A   1      65.233  35.074 -22.172  0.00  0.00    +0.126 A 
+ATOM      7  C13 UNK A   1      65.718  34.273 -21.125  0.00  0.00    -0.047 A 
+ATOM      8  C14 UNK A   1      67.073  34.340 -20.762  0.00  0.00    +0.074 A 
+ATOM      9  C15 UNK A   1      67.936  35.210 -21.447  0.00  0.00    -0.071 A 
+ATOM     10  C16 UNK A   1      67.444  36.008 -22.491  0.00  0.00    +0.075 A 
+ATOM     11  N1  UNK A   1      68.318  36.858 -23.146  0.00  0.00    -0.303 N 
+ATOM     12  H20 UNK A   1      69.285  36.882 -22.863  0.00  0.00    +0.295 HD
+ENDROOT
+BRANCH   2  13
+ATOM     13  O2  UNK A   1      66.014  38.366 -25.563  0.00  0.00    -0.498 OA
+ATOM     14  H21 UNK A   1      66.724  39.043 -25.708  0.00  0.00    +0.441 HD
+ENDBRANCH   2  13
+BRANCH   1  15
+ATOM     15  C7  UNK A   1      68.949  38.590 -24.811  0.00  0.00    -0.011 C 
+BRANCH  15  16
+ATOM     16  C6  UNK A   1      69.951  39.342 -23.902  0.00  0.00    +0.055 C 
+BRANCH  16  17
+ATOM     17  C5  UNK A   1      71.430  39.009 -24.219  0.00  0.00    -0.008 C 
+BRANCH  17  18
+ATOM     18  C4  UNK A   1      72.201  38.644 -22.929  0.00  0.00    +0.008 C 
+BRANCH  18  19
+ATOM     19  C3  UNK A   1      71.660  37.380 -22.225  0.00  0.00    -0.002 C 
+BRANCH  19  21
+ATOM     20  C1  UNK A   1      70.559  37.354 -19.901  0.00  0.00    +0.004 C 
+ATOM     21  C2  UNK A   1      71.879  37.453 -20.696  0.00  0.00    -0.001 C 
+ENDBRANCH  19  21
+ENDBRANCH  18  19
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH   1  15
+TORSDOF 7
+ENDMDL
