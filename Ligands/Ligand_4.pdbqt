@@ -1,0 +1,27 @@
+REMARK  Name = 7-hydroxyguanine.mol
+REMARK  1 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N2_5  and  O1_6
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  UNK A   1      20.738  -8.256  -0.079  0.00  0.00    +0.554 A 
+ATOM      2  N1  UNK A   1      19.876  -7.161  -0.048  0.00  0.00    -0.634 NA
+ATOM      3  C2  UNK A   1      18.684  -7.743  -0.022  0.00  0.00    +0.627 A 
+ATOM      4  C3  UNK A   1      18.739  -9.079  -0.041  0.00  0.00    -0.401 A 
+ATOM      5  N2  UNK A   1      20.049  -9.451  -0.084  0.00  0.00    -0.062 N 
+ATOM      6  C4  UNK A   1      17.565  -9.814  -0.001  0.00  0.00    +0.753 C 
+ATOM      7  O2  UNK A   1      17.596 -11.028   0.001  0.00  0.00    -0.636 OA
+ATOM      8  N3  UNK A   1      16.427  -9.080   0.047  0.00  0.00    -0.491 N 
+ATOM      9  C5  UNK A   1      16.474  -7.713   0.063  0.00  0.00    +0.573 C 
+ATOM     10  N4  UNK A   1      17.557  -6.968   0.027  0.00  0.00    -0.705 NA
+ATOM     11  N5  UNK A   1      15.287  -7.066   0.096  0.00  0.00    -0.482 N 
+ATOM     12  H3  UNK A   1      15.571  -9.592   0.113  0.00  0.00    +0.340 HD
+ATOM     13  H4  UNK A   1      15.383  -6.071  -0.046  0.00  0.00    +0.269 HD
+ATOM     14  H5  UNK A   1      14.502  -7.530  -0.327  0.00  0.00    +0.269 HD
+ENDROOT
+BRANCH   5  15
+ATOM     15  O1  UNK A   1      20.522 -10.759  -0.036  0.00  0.00    -0.421 OA
+ATOM     16  H2  UNK A   1      19.684 -11.284  -0.007  0.00  0.00    +0.450 HD
+ENDBRANCH   5  15
+TORSDOF 1

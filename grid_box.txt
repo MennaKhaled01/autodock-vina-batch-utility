@@ -1,0 +1,4 @@
+mexB_MM
+spacing    1.000
+npts       34 22 44
+center    69.554 30.314 -12.126
