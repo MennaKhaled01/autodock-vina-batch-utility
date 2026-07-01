@@ -4,7 +4,7 @@ A beginner-friendly Python script that automates virtual screening of a ligand l
 
 ---
 
-## Where This Fits
+## Why This Script
 
 Most docking tutorials cover structure preparation (protonation, PDB cleanup, grid box setup) using GUI tools like AutoDockTools or PyRx. These are useful for learning the concepts but are built around docking one ligand at a time by hand. That does not scale to a real screening library.
 
